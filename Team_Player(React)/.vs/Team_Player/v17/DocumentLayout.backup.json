@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\components\\teams.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\components\\teams.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\components\\teamform.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\components\\teamform.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|solutionrelative:team_player.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\services\\teamservice.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\services\\teamservice.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\components\\navmenu.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\components\\navmenu.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\interfaces\\team.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\interfaces\\team.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\interfaces\\player.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\interfaces\\player.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\src\\components\\home.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\src\\components\\home.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.server\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|solutionrelative:team_player.server\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.client\\team_player.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3C1C284A-7EFB-5CC5-06DE-C975938DE55C}|team_player.client\\team_player.client.esproj|solutionrelative:team_player.client\\team_player.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.server\\controllers\\teamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|solutionrelative:team_player.server\\controllers\\teamscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Team_Player_DB/True/SqlTable/dbo.Players.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Team_Player_DB/True/SqlTable/dbo.Teams.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|solutionrelative:team_player.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.server\\models\\dtos\\playerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|solutionrelative:team_player.server\\models\\dtos\\playerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|d:\\team_player(reactproject)\\team_player(react)\\team_player.server\\migrations\\20251208100556_sa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B71B885D-CB74-4D8C-B14C-5A44DC8DC5E8}|Team_Player.Server\\Team_Player.Server.csproj|solutionrelative:team_player.server\\migrations\\20251208100556_sa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "index.css",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\index.css",
+              "RelativeDocumentMoniker": "team_player.client\\src\\index.css",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\index.css",
+              "RelativeToolTip": "team_player.client\\src\\index.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-22T10:15:45.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.css",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\App.css",
+              "RelativeDocumentMoniker": "team_player.client\\src\\App.css",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\App.css",
+              "RelativeToolTip": "team_player.client\\src\\App.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-22T10:14:49.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "main.tsx",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\main.tsx",
+              "RelativeDocumentMoniker": "team_player.client\\src\\main.tsx",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\main.tsx",
+              "RelativeToolTip": "team_player.client\\src\\main.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-09T10:54:41.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "Team_Player.Server\\appsettings.json",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\appsettings.json",
+              "RelativeToolTip": "Team_Player.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-08T10:03:15.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TeamForm.tsx",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\components\\TeamForm.tsx",
+              "RelativeDocumentMoniker": "team_player.client\\src\\components\\TeamForm.tsx",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\components\\TeamForm.tsx",
+              "RelativeToolTip": "team_player.client\\src\\components\\TeamForm.tsx",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAALoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-10T12:20:33.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Teams.tsx",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\components\\Teams.tsx",
+              "RelativeDocumentMoniker": "team_player.client\\src\\components\\Teams.tsx",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\components\\Teams.tsx",
+              "RelativeToolTip": "team_player.client\\src\\components\\Teams.tsx",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAACkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-10T12:16:10.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.tsx",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\App.tsx",
+              "RelativeDocumentMoniker": "team_player.client\\src\\App.tsx",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\App.tsx",
+              "RelativeToolTip": "team_player.client\\src\\App.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-10T12:22:22.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NavMenu.tsx",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\components\\NavMenu.tsx",
+              "RelativeDocumentMoniker": "team_player.client\\src\\components\\NavMenu.tsx",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\components\\NavMenu.tsx",
+              "RelativeToolTip": "team_player.client\\src\\components\\NavMenu.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-10T12:14:32.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeamService.ts",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\services\\TeamService.ts",
+              "RelativeDocumentMoniker": "team_player.client\\src\\services\\TeamService.ts",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\services\\TeamService.ts",
+              "RelativeToolTip": "team_player.client\\src\\services\\TeamService.ts",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-10T12:11:55.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Home.tsx",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\components\\Home.tsx",
+              "RelativeDocumentMoniker": "team_player.client\\src\\components\\Home.tsx",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\components\\Home.tsx",
+              "RelativeToolTip": "team_player.client\\src\\components\\Home.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-10T12:15:37.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Team.ts",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\interfaces\\Team.ts",
+              "RelativeDocumentMoniker": "team_player.client\\src\\interfaces\\Team.ts",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\interfaces\\Team.ts",
+              "RelativeToolTip": "team_player.client\\src\\interfaces\\Team.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-10T12:10:03.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Player.ts",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\interfaces\\Player.ts",
+              "RelativeDocumentMoniker": "team_player.client\\src\\interfaces\\Player.ts",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\src\\interfaces\\Player.ts",
+              "RelativeToolTip": "team_player.client\\src\\interfaces\\Player.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-10T12:09:23.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "vite.config.ts",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\vite.config.ts",
+              "RelativeDocumentMoniker": "team_player.client\\vite.config.ts",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\vite.config.ts",
+              "RelativeToolTip": "team_player.client\\vite.config.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-12-10T12:45:04.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\index.html",
+              "RelativeDocumentMoniker": "team_player.client\\index.html",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\index.html",
+              "RelativeToolTip": "team_player.client\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-12-11T10:07:56.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TeamsController.cs",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Controllers\\TeamsController.cs",
+              "RelativeDocumentMoniker": "Team_Player.Server\\Controllers\\TeamsController.cs",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Controllers\\TeamsController.cs",
+              "RelativeToolTip": "Team_Player.Server\\Controllers\\TeamsController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwF0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:13:05.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "dbo.Teams.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Team_Player_DB/True/SqlTable/dbo.Teams.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Team_Player_DB/True/SqlTable/dbo.Teams.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-08T10:06:55.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DbModels.cs",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Models\\DbModels.cs",
+              "RelativeDocumentMoniker": "Team_Player.Server\\Models\\DbModels.cs",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Models\\DbModels.cs",
+              "RelativeToolTip": "Team_Player.Server\\Models\\DbModels.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwBUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:00:53.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "team_player.client.esproj",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\team_player.client.esproj",
+              "RelativeDocumentMoniker": "team_player.client\\team_player.client.esproj",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\team_player.client\\team_player.client.esproj",
+              "RelativeToolTip": "team_player.client\\team_player.client.esproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-08T12:00:52.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "dbo.Players.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Team_Player_DB/True/SqlTable/dbo.Players.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Team_Player_DB/True/SqlTable/dbo.Players.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-08T10:08:30.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251208100556_SA.cs",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Migrations\\20251208100556_SA.cs",
+              "RelativeDocumentMoniker": "Team_Player.Server\\Migrations\\20251208100556_SA.cs",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Migrations\\20251208100556_SA.cs",
+              "RelativeToolTip": "Team_Player.Server\\Migrations\\20251208100556_SA.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:05:56.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Program.cs",
+              "RelativeDocumentMoniker": "Team_Player.Server\\Program.cs",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Program.cs",
+              "RelativeToolTip": "Team_Player.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:03:58.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PlayerDto.cs",
+              "DocumentMoniker": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Models\\Dtos\\PlayerDto.cs",
+              "RelativeDocumentMoniker": "Team_Player.Server\\Models\\Dtos\\PlayerDto.cs",
+              "ToolTip": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\Models\\Dtos\\PlayerDto.cs",
+              "RelativeToolTip": "Team_Player.Server\\Models\\Dtos\\PlayerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T10:02:41.281Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+D:\React\Team_Player\team_player.client\obj\Debug\team_player.client.esproj.CoreCompileInputs.cache
+D:\Team_Player\team_player.client\obj\Debug\team_player.client.esproj.CoreCompileInputs.cache
+D:\React\Team_Player(React)\Team_Player(React)\team_player.client\obj\Debug\team_player.client.esproj.CoreCompileInputs.cache
+D:\Team_Player(ReactProject)\Team_Player(React)\team_player.client\obj\Debug\team_player.client.esproj.CoreCompileInputs.cache

@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:54675",
+"RedirectUrl": "",
+"LaunchCommand": "npm run dev",
+"WorkingDirectory": "D:\\Team_Player(ReactProject)\\Team_Player(React)\\Team_Player.Server\\..\\team_player.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}
